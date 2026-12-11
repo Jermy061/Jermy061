@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td valign="top"><code>├─ ⚙ backend:</code><br><br><img src="https://skillicons.dev/icons?i=nodejs,express,cs,dotnet" alt="Node.js Express C# dotnet"><br><sub><code>Node.js · Express · C# · .NET</code></sub></td>
-<td valign="top"><code>├─ ◉ payments_hosting:</code><br><br><img src="https://skillicons.dev/icons?i=vercel" alt="Vercel"> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/Mercado_Pago-009EE3?style=flat" alt="Mercado Pago"><br><sub><code>Stripe · Mercado Pago · Vercel · Neon</code></sub></td>
+<td valign="top"><code>├─ ◉ payments_hosting:</code><br><br><img src="https://skillicons.dev/icons?i=vercel" alt="Vercel"> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/Mercado_Pago-009EE3?style=flat" alt="Mercado Pago"><br><sub><code>Stripe · Mercado Pago · Vercel · Neon · Cloudflare R2</code></sub></td>
 </tr>
 <tr>
 <td valign="top"><code>├─ ✦ other_languages:</code><br><br><img src="https://skillicons.dev/icons?i=php,py,flutter" alt="PHP Python Flutter"><br><sub><code>PHP · Python · Flutter</code></sub></td>
@@ -74,15 +74,18 @@
 
 ## `$ ls proyectos/`
 
-| Proyecto | Qué construí | Tecnologías |
-|:--|:--|:--|
-| [SIGETRAM Bagua](https://github.com/Jermy061/sgd-bagua) | Digitalización y trazabilidad de trámites municipales. Proyecto de tres integrantes; aportes funcionales, seguridad y administración. | Next.js · TypeScript · Tailwind · PostgreSQL · Prisma · Neon · Auth.js |
-| [Transporte](https://github.com/Jermy061/Transporte) | Pasajes, encomiendas, caja, inventario, clientes y pagos en línea. | TypeScript · Stripe · Mercado Pago · Aiven · Vercel |
-| [ASP Levanto](https://github.com/Jermy061/ASP_Levanto) | Gestión de socios y leche, ventas, entregas, reportes, tienda y landing pública. | TypeScript · Tailwind · GSAP · Lenis · pnpm · Vercel |
-| [VetCare](https://github.com/Jermy061/vetcare) | Historias clínicas, citas, vacunación, recetas, adjuntos, auditoría, reportes y notificaciones. | TypeScript · React · Tailwind |
-| [Taller mecánico](https://github.com/Jermy061/taller-mecanico) | Operaciones, panel administrativo, reportes y web pública configurable. | TypeScript |
-| [Levanto Tur](https://github.com/Jermy061/LEVANTO_TUR) | Sistema turístico para el circuito de Levanto, Amazonas. | TypeScript |
-| [Restobar (colaboración)](https://github.com/TrzJhonDev/restobar-proyect) | Plataforma multi-tenant para restaurantes y bares con roles; equipo de cuatro. | TypeScript · Node.js · Express · Prisma · MySQL · React · Vite · Tailwind · Docker |
+| Proyecto | Qué construí | Tecnologías | Demo |
+|:--|:--|:--|:--:|
+| [Sistema de Trámite Documentario](https://github.com/Jermy061/sigetram-bagua) | Digitalización y trazabilidad de trámites municipales: mesa de partes, derivaciones, plazos, notificaciones e indicadores. Proyecto de tres integrantes; aportes funcionales, seguridad y administración. | Next.js · TypeScript · Tailwind · PostgreSQL · Prisma · Neon · Auth.js | [Ver](https://tramite-documentario-demo-jscs.vercel.app) |
+| [Clínica Pediátrica](https://github.com/Jermy061/clinica-pediatrica) | Historia clínica pediátrica con citas, triaje, curvas de crecimiento OMS, vacunación, laboratorio, farmacia integrada, caja y portal para familias. | Next.js · TypeScript · Express · PostgreSQL · Prisma · Neon | Pronto |
+| [Restobar](https://github.com/Jermy061/restobar-proyect) | Pedidos en salón y web, cocina en vivo, mesas, reservas, caja, inventario y carta digital. Empezó como proyecto en equipo; esta versión la reorganicé y mejoré. | TypeScript · Node.js · Express · Prisma · PostgreSQL · React · Vite · Tailwind · Cloudflare R2 | [Ver](https://restobar-demo-jscs.vercel.app) |
+| [Transporte](https://github.com/Jermy061/Transporte) | Pasajes, encomiendas, caja, inventario, clientes y pagos en línea. | TypeScript · Stripe · Mercado Pago · Aiven · Vercel | [Ver](https://transporte-jscs.vercel.app) |
+| [ASP Levanto](https://github.com/Jermy061/ASP_Levanto) | Gestión de socios y leche, ventas, entregas, reportes, tienda y landing pública. | TypeScript · Tailwind · GSAP · Lenis · pnpm · Vercel | [Ver](https://levanto-demo-jscs.vercel.app) |
+| [VetCare](https://github.com/Jermy061/vetcare) | Historias clínicas, citas, vacunación, recetas, adjuntos, auditoría, reportes y notificaciones. | TypeScript · React · Tailwind | [Ver](https://vetcare-demo-jscs.vercel.app) |
+| [Taller mecánico](https://github.com/Jermy061/taller-mecanico) | Operaciones, panel administrativo, reportes y web pública configurable. | TypeScript | [Ver](https://taller-demo-jscs.vercel.app) |
+| [Levanto Tur](https://github.com/Jermy061/LEVANTO_TUR) | Sistema turístico para el circuito de Levanto, Amazonas. | TypeScript | — |
+
+<p align="center"><sub>Los repositorios son privados; las demos usan datos ficticios y se reinician solas. Más detalle y videos en el <a href="https://portafolio-jscs.vercel.app">portafolio</a>.</sub></p>
 
 ---
 
@@ -109,6 +112,7 @@ Software Development with Claude Code · DataCamp
 <div align="center">
 <a href="https://linkedin.com/in/jermy-sneyder-cubas-solsol-54890a238"><img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="mailto:jermysneydercubassolsol@gmail.com"><img src="https://img.shields.io/badge/Email-171717?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email"></a>&nbsp;&nbsp;
+<a href="https://portafolio-jscs.vercel.app"><img src="https://img.shields.io/badge/Portafolio-171717?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portafolio"></a>&nbsp;&nbsp;
 <a href="https://github.com/Jermy061"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"></a>
 </div>
 
