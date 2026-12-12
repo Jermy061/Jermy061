@@ -83,6 +83,7 @@
 | [ASP Levanto](https://github.com/Jermy061/ASP_Levanto) | Gestión de socios y leche, ventas, entregas, reportes, tienda y landing pública. | TypeScript · Tailwind · GSAP · Lenis · pnpm · Vercel | [Ver](https://levanto-demo-jscs.vercel.app) |
 | [VetCare](https://github.com/Jermy061/vetcare) | Historias clínicas, citas, vacunación, recetas, adjuntos, auditoría, reportes y notificaciones. | TypeScript · React · Tailwind | [Ver](https://vetcare-demo-jscs.vercel.app) |
 | [Taller mecánico](https://github.com/Jermy061/taller-mecanico) | Operaciones, panel administrativo, reportes y web pública configurable. | TypeScript | [Ver](https://taller-demo-jscs.vercel.app) |
+| [Levanto PWA](https://github.com/Jermy061/pwa) | App web progresiva para el circuito de Levanto: el visitante arma su itinerario en el teléfono y lo sigue sin señal. Proyecto de tesis. | React · Vite · Tailwind · PWA · Express · Prisma · PostgreSQL | [Ver](https://levanto-pwa-demo-jscs.vercel.app) |
 | [Levanto Tur](https://github.com/Jermy061/LEVANTO_TUR) | Sistema turístico para el circuito de Levanto, Amazonas. | TypeScript | — |
 
 <p align="center"><sub>Los repositorios son privados; las demos usan datos ficticios y se reinician solas. Más detalle y videos en el <a href="https://portafolio-jscs.vercel.app">portafolio</a>.</sub></p>
