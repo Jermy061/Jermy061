@@ -119,4 +119,4 @@ Software Development with Claude Code · DataCamp
 </div>
 
 <br>
-<div align="center"><sub>Hecho desde Bagua, Amazonas, Perú · @Jermy061 </sub></div>
+<div align="center"><sub>Hecho desde Bagua, Amazonas, Perú · @Jermy061</sub></div>
